@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "sersoft-gmbh/setup-gh-cli-action",
+    "synced_tag": "v3.0.0",
+    "synced_commit": "3cb41a4434ca35de4d1c16e00dc7e16d38409494",
+    "archived": false
+  }
+}
